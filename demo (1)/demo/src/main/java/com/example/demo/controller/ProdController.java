@@ -1,7 +1,7 @@
 package com.example.demo.controller;
 
 import java.util.ArrayList;
-
+import com.example.demo.Model.Product;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -63,4 +63,5 @@ public class ProdController {
         }
 
         return "Product Not Found";
+    }
 }
